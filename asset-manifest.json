@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/bulkmail-one/static/css/main.e307d2fa.css",
+    "main.js": "/bulkmail-one/static/js/main.069c0aab.js",
+    "static/media/axios.cjs": "/bulkmail-one/static/media/axios.f5e5c4d2ad3bc47a8000.cjs",
+    "index.html": "/bulkmail-one/index.html",
+    "main.e307d2fa.css.map": "/bulkmail-one/static/css/main.e307d2fa.css.map",
+    "main.069c0aab.js.map": "/bulkmail-one/static/js/main.069c0aab.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e307d2fa.css",
+    "static/js/main.069c0aab.js"
+  ]
+}
